@@ -1,0 +1,92 @@
+{
+  "name": "Bot Pizzería Locos x la Pizza - Registro de Pedidos",
+  "nodes": [
+    {
+      "parameters": {
+        "httpMethod": "POST",
+        "path": "whatsapp",
+        "options": {}
+      },
+      "name": "Webhook WhatsApp",
+      "type": "n8n-nodes-base.webhook",
+      "typeVersion": 1,
+      "position": [
+        250,
+        300
+      ],
+      "id": "webhook-whatsapp-trigger"
+    },
+    {
+      "parameters": {
+        "mode": "runOnceForEachItem",
+        "jsCode": "// Extraer datos del pedido completado enviado por el motor del bot\nconst body = $json.body || $json;\n\nreturn {\n  Fecha: body.date || new Date().toLocaleString('es-AR'),\n  Telefono: body.phone || '',\n  Cliente: body.name || 'Cliente',\n  Detalle_Pedido: body.items || '',\n  Total: body.total || 0,\n  Tipo_Entrega: body.deliveryType || '',\n  Direccion: body.address || '',\n  Estado: body.status || 'PENDIENTE'\n};"
+      },
+      "name": "Formatear Pedido",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        470,
+        300
+      ],
+      "id": "code-format-order"
+    },
+    {
+      "parameters": {
+        "operation": "append",
+        "sheetId": {
+          "__rl": true,
+          "value": "TU_SPREADSHEET_ID_AQUI",
+          "mode": "list",
+          "cachedResultName": "Pedidos Pizzería"
+        },
+        "range": "Pedidos!A:H",
+        "options": {}
+      },
+      "name": "Guardar en Google Sheets",
+      "type": "n8n-nodes-base.googleSheets",
+      "typeVersion": 4,
+      "position": [
+        690,
+        300
+      ],
+      "id": "google-sheets-node",
+      "credentials": {
+        "googleSheetsOAuth2Api": {
+          "id": "google-sheets-cred-id",
+          "name": "Google Sheets account"
+        }
+      }
+    }
+  ],
+  "connections": {
+    "Webhook WhatsApp": {
+      "main": [
+        [
+          {
+            "node": "Formatear Pedido",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Formatear Pedido": {
+      "main": [
+        [
+          {
+            "node": "Guardar en Google Sheets",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "staticData": null,
+  "meta": {
+    "templateId": "pizzeria-locos-x-la-pizza"
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "pizzeria_name": "Locos x la Pizza",
+  "phone": "3855351828",
+  "pizza_sizes": [
+    {
+      "id": "4p",
+      "name": "4 Porciones (25cm x 25cm)",
+      "max_varieties": 1,
+      "description": "Pizza cuadrada personal (1 variedad)"
+    },
+    {
+      "id": "8p",
+      "name": "8 Porciones (30cm diámetro)",
+      "max_varieties": 2,
+      "description": "Pizza redonda familiar (hasta 2 variedades)"
+    },
+    {
+      "id": "18p",
+      "name": "18 Porciones (50cm x 25cm)",
+      "max_varieties": 2,
+      "description": "Pizza gigante rectangular Mitad & Mitad (hasta 2 variedades)"
+    },
+    {
+      "id": "36p",
+      "name": "36 Porciones (50cm x 50cm)",
+      "max_varieties": 4,
+      "description": "Pizza super gigante Cuatro Cuartos (hasta 4 variedades)"
+    }
+  ],
+  "varieties": [
+    { "name": "Muzarella", "price_4p": 6000, "price_8p": 10000, "price_18p": 20000, "price_36p": 31000 },
+    { "name": "Especial", "price_4p": 7000, "price_8p": 13000, "price_18p": 24000, "price_36p": 40000 },
+    { "name": "Napolitana", "price_4p": 7000, "price_8p": 13000, "price_18p": 24000, "price_36p": 40000 },
+    { "name": "Muzza Completa", "price_4p": 7000, "price_8p": 13000, "price_18p": 24000, "price_36p": 40000 },
+    { "name": "Fugazetta", "price_4p": 7000, "price_8p": 13000, "price_18p": 24000, "price_36p": 40000 },
+    { "name": "Choclo", "price_4p": 7000, "price_8p": 13000, "price_18p": 24000, "price_36p": 40000 },
+    { "name": "Provolone", "price_4p": 8000, "price_8p": 14000, "price_18p": 26000, "price_36p": 45000 },
+    { "name": "Berenjena", "price_4p": 8000, "price_8p": 14000, "price_18p": 26000, "price_36p": 45000 },
+    { "name": "Roquefort", "price_4p": 8000, "price_8p": 14000, "price_18p": 26000, "price_36p": 45000 },
+    { "name": "Calabresa", "price_4p": 8000, "price_8p": 14000, "price_18p": 26000, "price_36p": 45000 },
+    { "name": "Siciliana", "price_4p": 8000, "price_8p": 14000, "price_18p": 26000, "price_36p": 45000 },
+    { "name": "Bondiola", "price_4p": 8000, "price_8p": 14000, "price_18p": 26000, "price_36p": 45000 },
+    { "name": "Primavera", "price_4p": 8000, "price_8p": 14000, "price_18p": 26000, "price_36p": 45000 },
+    { "name": "Bambolera", "price_4p": 8000, "price_8p": 16000, "price_18p": 28000, "price_36p": 51000 },
+    { "name": "Doble Provolone", "price_4p": 8000, "price_8p": 16000, "price_18p": 28000, "price_36p": 51000 },
+    { "name": "Super Calabresa", "price_4p": 9000, "price_8p": 16000, "price_18p": 28000, "price_36p": 51000 },
+    { "name": "Super Roquefort", "price_4p": 9000, "price_8p": 16000, "price_18p": 28000, "price_36p": 51000 },
+    { "name": "Brasilera", "price_4p": 9000, "price_8p": 16000, "price_18p": 28000, "price_36p": 51000 },
+    { "name": "Rucula", "price_4p": 9000, "price_8p": 16000, "price_18p": 28000, "price_36p": 51000 },
+    { "name": "4 Quesos", "price_4p": 9000, "price_8p": 16000, "price_18p": 28000, "price_36p": 51000 },
+    { "name": "Palmitos", "price_4p": 9000, "price_8p": 16000, "price_18p": 28000, "price_36p": 51000 },
+    { "name": "Americana", "price_4p": 9000, "price_8p": 16000, "price_18p": 28000, "price_36p": 51000 },
+    { "name": "Champiñones", "price_4p": 9000, "price_8p": 16000, "price_18p": 28000, "price_36p": 51000 },
+    { "name": "Napozetta", "price_4p": 9000, "price_8p": 16000, "price_18p": 28000, "price_36p": 51000 }
+  ],
+  "empanadas": [
+    { "id": "emp_carne", "name": "Carne Cortada a Cuchillo" },
+    { "id": "emp_pollo", "name": "Pollo Ahumado" }
+  ]
+}

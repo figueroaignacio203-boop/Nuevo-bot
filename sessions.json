@@ -1,0 +1,22 @@
+{
+  "123": {
+    "phone": "123",
+    "name": "Test",
+    "state": "WELCOME",
+    "cart": [],
+    "tempItem": {},
+    "address": "",
+    "deliveryType": "",
+    "lastUpdated": "2026-08-10T19:29:41.512Z"
+  },
+  "5493855351828": {
+    "phone": "5493855351828",
+    "name": "Test",
+    "state": "WELCOME",
+    "cart": [],
+    "tempItem": {},
+    "address": "",
+    "deliveryType": "",
+    "lastUpdated": "2026-08-10T19:28:40.495Z"
+  }
+}

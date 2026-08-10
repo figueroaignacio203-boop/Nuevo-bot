@@ -1,0 +1,19 @@
+{
+  "name": "bot-pizzeria-n8n",
+  "version": "1.0.0",
+  "description": "WhatsApp Pizzeria Bot using n8n and Baileys WhatsApp Bridge",
+  "main": "whatsapp-bridge.js",
+  "scripts": {
+    "start": "node whatsapp-bridge.js",
+    "n8n": "npx n8n"
+  },
+  "dependencies": {
+    "@whiskeysockets/baileys": "^6.7.18",
+    "axios": "^1.7.9",
+    "cors": "^2.8.5",
+    "express": "^4.21.2",
+    "pino": "^9.6.0",
+    "puppeteer-core": "^25.5.0",
+    "qrcode-terminal": "^0.12.0"
+  }
+}
